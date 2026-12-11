@@ -1,0 +1,9 @@
+{
+  "name": "kuetix/fs",
+  "type": "package",
+  "description": "Kuetix engine package: small reusable transitions and workflows over the local filesystem (files, directories, paths, links, streaming reads/writes)",
+  "version": "0.1.0",
+  "engine": "v1.2.0",
+  "publisher": "",
+  "keywords": ["kuetix", "kuetix/fs", "fs", "filesystem", "files", "package", "module"]
+}

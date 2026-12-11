@@ -1,0 +1,40 @@
+module appendline
+
+import services/common
+
+workflow appendline {
+  start: DoOp
+
+  state DoOp {
+    action fs/stream.AppendLine(
+      path: $args.path,
+      text: $args.text
+    ) as result
+    on success -> Finish
+    on fail -> HandleError
+  }
+
+  state HandleError {
+    action services/common/errors.OnAnyError(
+      msg: "fs appendline failed",
+      statusCode: 500
+    ) as errorHandler
+    on success -> RespondError
+  }
+
+  state Finish {
+    action services/common/response.Response(
+      value: $result,
+      statusCode: 200
+    ) as response
+    end ok
+  }
+
+  state RespondError {
+    action services/common/response.Response(
+      value: {error: $error.message},
+      statusCode: 500
+    ) as errorResponse
+    end fail
+  }
+}

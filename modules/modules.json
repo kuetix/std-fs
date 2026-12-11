@@ -1,0 +1,2137 @@
+{
+  "fs/dir": {
+    "info": {
+      "go_module": "github.com/kuetix/std-fs",
+      "namespace": "fs",
+      "class": "dir",
+      "label": "Dir Module",
+      "description": "Handles dir operations for fs service"
+    },
+    "methods": [
+      {
+        "value": "Create",
+        "label": "Create(path string, mode string) (r domain.FlowStepResult)",
+        "names": "Create(path, mode) r",
+        "types": "Create(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "Create",
+          "receiver_type": "*dirTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Glob",
+        "label": "Glob(pattern string) (r domain.FlowStepResult)",
+        "names": "Glob(pattern) r",
+        "types": "Glob(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "Glob",
+          "receiver_type": "*dirTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "pattern"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "List",
+        "label": "List(path string) (r domain.FlowStepResult)",
+        "names": "List(path) r",
+        "types": "List(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "List",
+          "receiver_type": "*dirTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "List",
+        "label": "List(path string) (r domain.FlowStepResult)",
+        "names": "List(path) r",
+        "types": "List(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "List",
+          "receiver_type": "*dirTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Create",
+        "label": "Create(path string, mode string) (r domain.FlowStepResult)",
+        "names": "Create(path, mode) r",
+        "types": "Create(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "Create",
+          "receiver_type": "*dirTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Remove",
+        "label": "Remove(path string) (r domain.FlowStepResult)",
+        "names": "Remove(path) r",
+        "types": "Remove(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "Remove",
+          "receiver_type": "*dirTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Glob",
+        "label": "Glob(pattern string) (r domain.FlowStepResult)",
+        "names": "Glob(pattern) r",
+        "types": "Glob(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "Glob",
+          "receiver_type": "*dirTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "pattern"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Walk",
+        "label": "Walk(path string, maxDepth int) (r domain.FlowStepResult)",
+        "names": "Walk(path, maxDepth) r",
+        "types": "Walk(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "Walk",
+          "receiver_type": "*dirTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "maxDepth"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "TempDir",
+        "label": "TempDir(prefix string) (r domain.FlowStepResult)",
+        "names": "TempDir(prefix) r",
+        "types": "TempDir(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "TempDir",
+          "receiver_type": "*dirTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "prefix"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Remove",
+        "label": "Remove(path string) (r domain.FlowStepResult)",
+        "names": "Remove(path) r",
+        "types": "Remove(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "Remove",
+          "receiver_type": "*dirTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "TempDir",
+        "label": "TempDir(prefix string) (r domain.FlowStepResult)",
+        "names": "TempDir(prefix) r",
+        "types": "TempDir(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "TempDir",
+          "receiver_type": "*dirTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "prefix"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Walk",
+        "label": "Walk(path string, maxDepth int) (r domain.FlowStepResult)",
+        "names": "Walk(path, maxDepth) r",
+        "types": "Walk(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/dir.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "dir",
+          "name": "Walk",
+          "receiver_type": "*dirTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "maxDepth"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      }
+    ]
+  },
+  "fs/file": {
+    "info": {
+      "go_module": "github.com/kuetix/std-fs",
+      "namespace": "fs",
+      "class": "file",
+      "label": "File Module",
+      "description": "Handles file operations for fs service"
+    },
+    "methods": [
+      {
+        "value": "Append",
+        "label": "Append(path string, content string, mode string) (r domain.FlowStepResult)",
+        "names": "Append(path, content, mode) r",
+        "types": "Append(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Append",
+          "receiver_type": "*fileTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "content",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Chmod",
+        "label": "Chmod(path string, mode string) (r domain.FlowStepResult)",
+        "names": "Chmod(path, mode) r",
+        "types": "Chmod(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Chmod",
+          "receiver_type": "*fileTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Chown",
+        "label": "Chown(path string, uid int, gid int) (r domain.FlowStepResult)",
+        "names": "Chown(path, uid, gid) r",
+        "types": "Chown(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Chown",
+          "receiver_type": "*fileTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "uid",
+            "gid"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Copy",
+        "label": "Copy(src string, dst string) (r domain.FlowStepResult)",
+        "names": "Copy(src, dst) r",
+        "types": "Copy(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Copy",
+          "receiver_type": "*fileTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "src",
+            "dst"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Create",
+        "label": "Create(path string, content string, mode string) (r domain.FlowStepResult)",
+        "names": "Create(path, content, mode) r",
+        "types": "Create(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Create",
+          "receiver_type": "*fileTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "content",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Delete",
+        "label": "Delete(path string) (r domain.FlowStepResult)",
+        "names": "Delete(path) r",
+        "types": "Delete(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Delete",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Exists",
+        "label": "Exists(path string) (r domain.FlowStepResult)",
+        "names": "Exists(path) r",
+        "types": "Exists(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Exists",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Move",
+        "label": "Move(src string, dst string) (r domain.FlowStepResult)",
+        "names": "Move(src, dst) r",
+        "types": "Move(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Move",
+          "receiver_type": "*fileTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "src",
+            "dst"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Read",
+        "label": "Read(path string) (r domain.FlowStepResult)",
+        "names": "Read(path) r",
+        "types": "Read(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Read",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Write",
+        "label": "Write(path string, content string, mode string) (r domain.FlowStepResult)",
+        "names": "Write(path, content, mode) r",
+        "types": "Write(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Write",
+          "receiver_type": "*fileTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "content",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Append",
+        "label": "Append(path string, content string, mode string) (r domain.FlowStepResult)",
+        "names": "Append(path, content, mode) r",
+        "types": "Append(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Append",
+          "receiver_type": "*fileTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "content",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Create",
+        "label": "Create(path string, content string, mode string) (r domain.FlowStepResult)",
+        "names": "Create(path, content, mode) r",
+        "types": "Create(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Create",
+          "receiver_type": "*fileTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "content",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Exists",
+        "label": "Exists(path string) (r domain.FlowStepResult)",
+        "names": "Exists(path) r",
+        "types": "Exists(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Exists",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Stat",
+        "label": "Stat(path string) (r domain.FlowStepResult)",
+        "names": "Stat(path) r",
+        "types": "Stat(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Stat",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Delete",
+        "label": "Delete(path string) (r domain.FlowStepResult)",
+        "names": "Delete(path) r",
+        "types": "Delete(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Delete",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Copy",
+        "label": "Copy(src string, dst string) (r domain.FlowStepResult)",
+        "names": "Copy(src, dst) r",
+        "types": "Copy(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Copy",
+          "receiver_type": "*fileTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "src",
+            "dst"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Move",
+        "label": "Move(src string, dst string) (r domain.FlowStepResult)",
+        "names": "Move(src, dst) r",
+        "types": "Move(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Move",
+          "receiver_type": "*fileTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "src",
+            "dst"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Touch",
+        "label": "Touch(path string) (r domain.FlowStepResult)",
+        "names": "Touch(path) r",
+        "types": "Touch(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Touch",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Truncate",
+        "label": "Truncate(path string, size int) (r domain.FlowStepResult)",
+        "names": "Truncate(path, size) r",
+        "types": "Truncate(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Truncate",
+          "receiver_type": "*fileTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "size"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Chmod",
+        "label": "Chmod(path string, mode string) (r domain.FlowStepResult)",
+        "names": "Chmod(path, mode) r",
+        "types": "Chmod(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Chmod",
+          "receiver_type": "*fileTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Chown",
+        "label": "Chown(path string, uid int, gid int) (r domain.FlowStepResult)",
+        "names": "Chown(path, uid, gid) r",
+        "types": "Chown(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Chown",
+          "receiver_type": "*fileTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "uid",
+            "gid"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Read",
+        "label": "Read(path string) (r domain.FlowStepResult)",
+        "names": "Read(path) r",
+        "types": "Read(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Read",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Stat",
+        "label": "Stat(path string) (r domain.FlowStepResult)",
+        "names": "Stat(path) r",
+        "types": "Stat(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Stat",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Touch",
+        "label": "Touch(path string) (r domain.FlowStepResult)",
+        "names": "Touch(path) r",
+        "types": "Touch(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Touch",
+          "receiver_type": "*fileTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Truncate",
+        "label": "Truncate(path string, size int) (r domain.FlowStepResult)",
+        "names": "Truncate(path, size) r",
+        "types": "Truncate(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Truncate",
+          "receiver_type": "*fileTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "size"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Write",
+        "label": "Write(path string, content string, mode string) (r domain.FlowStepResult)",
+        "names": "Write(path, content, mode) r",
+        "types": "Write(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/file.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "file",
+          "name": "Write",
+          "receiver_type": "*fileTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "content",
+            "mode"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      }
+    ]
+  },
+  "fs/link": {
+    "info": {
+      "go_module": "github.com/kuetix/std-fs",
+      "namespace": "fs",
+      "class": "link",
+      "label": "Link Module",
+      "description": "Handles link operations for fs service"
+    },
+    "methods": [
+      {
+        "value": "Hardlink",
+        "label": "Hardlink(target string, link string) (r domain.FlowStepResult)",
+        "names": "Hardlink(target, link) r",
+        "types": "Hardlink(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/link.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "link",
+          "name": "Hardlink",
+          "receiver_type": "*linkTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "target",
+            "link"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Symlink",
+        "label": "Symlink(target string, link string) (r domain.FlowStepResult)",
+        "names": "Symlink(target, link) r",
+        "types": "Symlink(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/link.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "link",
+          "name": "Symlink",
+          "receiver_type": "*linkTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "target",
+            "link"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Hardlink",
+        "label": "Hardlink(target string, link string) (r domain.FlowStepResult)",
+        "names": "Hardlink(target, link) r",
+        "types": "Hardlink(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/link.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "link",
+          "name": "Hardlink",
+          "receiver_type": "*linkTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "target",
+            "link"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Readlink",
+        "label": "Readlink(link string) (r domain.FlowStepResult)",
+        "names": "Readlink(link) r",
+        "types": "Readlink(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/link.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "link",
+          "name": "Readlink",
+          "receiver_type": "*linkTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "link"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Readlink",
+        "label": "Readlink(link string) (r domain.FlowStepResult)",
+        "names": "Readlink(link) r",
+        "types": "Readlink(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/link.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "link",
+          "name": "Readlink",
+          "receiver_type": "*linkTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "link"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Symlink",
+        "label": "Symlink(target string, link string) (r domain.FlowStepResult)",
+        "names": "Symlink(target, link) r",
+        "types": "Symlink(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/link.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "link",
+          "name": "Symlink",
+          "receiver_type": "*linkTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "target",
+            "link"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      }
+    ]
+  },
+  "fs/path": {
+    "info": {
+      "go_module": "github.com/kuetix/std-fs",
+      "namespace": "fs",
+      "class": "path",
+      "label": "Path Module",
+      "description": "Handles path operations for fs service"
+    },
+    "methods": [
+      {
+        "value": "Abs",
+        "label": "Abs(path string) (r domain.FlowStepResult)",
+        "names": "Abs(path) r",
+        "types": "Abs(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Abs",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Base",
+        "label": "Base(path string) (r domain.FlowStepResult)",
+        "names": "Base(path) r",
+        "types": "Base(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Base",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Clean",
+        "label": "Clean(path string) (r domain.FlowStepResult)",
+        "names": "Clean(path) r",
+        "types": "Clean(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Clean",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Dir",
+        "label": "Dir(path string) (r domain.FlowStepResult)",
+        "names": "Dir(path) r",
+        "types": "Dir(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Dir",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Ext",
+        "label": "Ext(path string) (r domain.FlowStepResult)",
+        "names": "Ext(path) r",
+        "types": "Ext(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Ext",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Join",
+        "label": "Join(base string, name string) (r domain.FlowStepResult)",
+        "names": "Join(base, name) r",
+        "types": "Join(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Join",
+          "receiver_type": "*pathTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "base",
+            "name"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Join",
+        "label": "Join(base string, name string) (r domain.FlowStepResult)",
+        "names": "Join(base, name) r",
+        "types": "Join(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Join",
+          "receiver_type": "*pathTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "base",
+            "name"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Base",
+        "label": "Base(path string) (r domain.FlowStepResult)",
+        "names": "Base(path) r",
+        "types": "Base(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Base",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Dir",
+        "label": "Dir(path string) (r domain.FlowStepResult)",
+        "names": "Dir(path) r",
+        "types": "Dir(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Dir",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Ext",
+        "label": "Ext(path string) (r domain.FlowStepResult)",
+        "names": "Ext(path) r",
+        "types": "Ext(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Ext",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Clean",
+        "label": "Clean(path string) (r domain.FlowStepResult)",
+        "names": "Clean(path) r",
+        "types": "Clean(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Clean",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Abs",
+        "label": "Abs(path string) (r domain.FlowStepResult)",
+        "names": "Abs(path) r",
+        "types": "Abs(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/path.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "path",
+          "name": "Abs",
+          "receiver_type": "*pathTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      }
+    ]
+  },
+  "fs/stream": {
+    "info": {
+      "go_module": "github.com/kuetix/std-fs",
+      "namespace": "fs",
+      "class": "stream",
+      "label": "Stream Module",
+      "description": "Handles stream operations for fs service"
+    },
+    "methods": [
+      {
+        "value": "AppendLine",
+        "label": "AppendLine(path string, text string) (r domain.FlowStepResult)",
+        "names": "AppendLine(path, text) r",
+        "types": "AppendLine(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "AppendLine",
+          "receiver_type": "*streamTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "text"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "ReadRange",
+        "label": "ReadRange(path string, offset int, length int) (r domain.FlowStepResult)",
+        "names": "ReadRange(path, offset, length) r",
+        "types": "ReadRange(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "ReadRange",
+          "receiver_type": "*streamTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "offset",
+            "length"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "WriteBase64",
+        "label": "WriteBase64(path string, data string, offset int) (r domain.FlowStepResult)",
+        "names": "WriteBase64(path, data, offset) r",
+        "types": "WriteBase64(string, string, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "WriteBase64",
+          "receiver_type": "*streamTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "data",
+            "offset"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "ReadLines",
+        "label": "ReadLines(path string, start int, count int) (r domain.FlowStepResult)",
+        "names": "ReadLines(path, start, count) r",
+        "types": "ReadLines(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "ReadLines",
+          "receiver_type": "*streamTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "start",
+            "count"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Tail",
+        "label": "Tail(path string, n int) (r domain.FlowStepResult)",
+        "names": "Tail(path, n) r",
+        "types": "Tail(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "Tail",
+          "receiver_type": "*streamTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "n"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "AppendLine",
+        "label": "AppendLine(path string, text string) (r domain.FlowStepResult)",
+        "names": "AppendLine(path, text) r",
+        "types": "AppendLine(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "AppendLine",
+          "receiver_type": "*streamTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "text"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "ReadLines",
+        "label": "ReadLines(path string, start int, count int) (r domain.FlowStepResult)",
+        "names": "ReadLines(path, start, count) r",
+        "types": "ReadLines(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "ReadLines",
+          "receiver_type": "*streamTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "start",
+            "count"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "ReadRange",
+        "label": "ReadRange(path string, offset int, length int) (r domain.FlowStepResult)",
+        "names": "ReadRange(path, offset, length) r",
+        "types": "ReadRange(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "ReadRange",
+          "receiver_type": "*streamTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "offset",
+            "length"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Tail",
+        "label": "Tail(path string, n int) (r domain.FlowStepResult)",
+        "names": "Tail(path, n) r",
+        "types": "Tail(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "Tail",
+          "receiver_type": "*streamTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "n"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "WriteBase64",
+        "label": "WriteBase64(path string, data string, offset int) (r domain.FlowStepResult)",
+        "names": "WriteBase64(path, data, offset) r",
+        "types": "WriteBase64(string, string, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-fs",
+          "file_path": "modules/fs/transitions/stream.go",
+          "module_path": "modules",
+          "namespace": "fs",
+          "class": "stream",
+          "name": "WriteBase64",
+          "receiver_type": "*streamTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "path",
+            "data",
+            "offset"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      }
+    ]
+  }
+}
